@@ -2,7 +2,7 @@
 
 **Your Gmail in Telegram — with multiple accounts.** The official Gmail bot allows only one Gmail account; this one lets every user connect many, get every new mail (inbox **and** spam) inside Telegram, and reply without leaving the chat.
 
-Made by [DEメTER](https://t.me/xdotdexter) · Channel: [@btcmoonx](https://t.me/btcmoonx)
+Made by [DEメTER](https://t.me/xdotdexter) · Channel: [@DexterBotsHub](https://t.me/DexterBotsHub)
 
 ## What it does
 
@@ -13,7 +13,7 @@ Made by [DEメTER](https://t.me/xdotdexter) · Channel: [@btcmoonx](https://t.me
 - 📎 **Attachments** — listed on the mail and downloadable.
 - 👥 **Multiple Gmail accounts per user** — the headline feature.
 - 👁 **Track friends** — get a message when a tracked Telegram user comes online.
-- 🔒 **Members only** — the bot works only for @btcmoonx channel members, on **every** plan; paid users get no exemption. Leaving pauses the service; all data is kept.
+- 🔒 **Members only** — the bot works only for @DexterBotsHub channel members, on **every** plan; paid users get no exemption. Leaving pauses the service; all data is kept.
 - 🧹 **History stays** — the bot never deletes chat history.
 - 🗄 **Automatic backup** — the owner receives a full backup zip every day (and with `/backup`); restore on a new phone from the zip alone (see RESTORE.txt inside it).
 - 🔁 **Boot auto-start** — with Termux:Boot, bot + watcher start when the phone turns on.
@@ -92,7 +92,7 @@ Referrals are **instant** again: **5 $XOX per referral**. Bursts of referrals tr
 
 **Update:** referrals are now **unlimited** - no warnings, no caps. Every referral instantly earns 5 $XOX.
 
-**Update:** new - @btcmoonx channel posts are now copied to all bot users automatically. Premium users can opt out with /posts off (Free plan always receives them). Messages sent while the bot was off get a maintenance reply.
+**Update:** new - @DexterBotsHub channel posts are now copied to all bot users automatically. Premium users can opt out with /posts off (Free plan always receives them). Messages sent while the bot was off get a maintenance reply.
 
 ## Update — v10
 
